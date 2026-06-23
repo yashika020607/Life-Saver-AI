@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Deadline Guardian AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="hero">
+        <h1>🚀 Deadline Guardian AI</h1>
+        <p>
+            Your AI Productivity Copilot
+        </p>
+    </div>
+
+        <div class="stats-grid">
+
+        <div class="stat-card">
+            🎯 Stay Ahead of Deadlines
+        </div>
+
+        <div class="stat-card">
+            🚨 Detect High Risk Tasks
+        </div>
+
+        <div class="stat-card">
+            📈 Improve Productivity
+        </div>
+
+    </div>
+
+        <input type="text" id="taskName" placeholder="Task Name">
+
+        <input type="date" id="deadline">
+
+        <input type="number" id="hours" placeholder="Estimated Hours">
+        <select id="category">
+        <option value="Study">📚 Study</option>
+        <option value="Career">💼 Career</option>
+        <option value="Personal">🏠 Personal</option>
+        <option value="Hackathon">🚀 Hackathon</option>
+    </select>
+
+        <button onclick="addTask()">Add Task</button>
+
+        <h2>Your Tasks</h2>
+
+        <ul id="taskList"></ul>
+
+        <button id="generatePlan">
+            Generate AI Plan
+        </button>
+
+        <button onclick="resetAllTasks()">
+        🔄 Start New Session
+        </button>
+
+        <h2>AI Plan</h2>
+
+        <div id="aiOutput"></div>
+
+        <h2>Progress</h2>
+
+        <div id="progress">
+            0% Completed
+        </div>
+
+        <h2>Dashboard</h2>
+
+        <div id="score">
+            Productivity Score: 0/100
+        </div>
+
+        <h2>Deadline Risk Analysis</h2>
+
+        <div id="riskOutput">
+            No risks detected.
+        </div>
+
+        <h2>📅 Today's Schedule</h2>
+
+        <div id="scheduleOutput">
+            Generate a plan to see your schedule.
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

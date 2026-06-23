@@ -1,0 +1,220 @@
+/* Mission Control Dashboard Theme */
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0F172A;
+    margin: 0;
+    padding: 20px;
+    color: white;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px;
+}
+
+/* Hero Section */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #38BDF8,
+        #6366F1
+    );
+
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 25px;
+
+    box-shadow:
+        0 0 20px rgba(56,189,248,0.4);
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: 38px;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* Cards */
+
+h2 {
+    color: #38BDF8;
+    margin-top: 25px;
+}
+
+#progress,
+#score,
+#riskOutput,
+#aiOutput {
+    background: #1E293B;
+    padding: 18px;
+    border-radius: 15px;
+    margin-top: 12px;
+
+    box-shadow:
+        0 0 15px rgba(0,0,0,0.3);
+}
+
+/* Inputs */
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+    border: 1px solid #334155;
+    border-radius: 10px;
+
+    background: #1E293B;
+    color: white;
+
+    box-sizing: border-box;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #38BDF8;
+}
+
+/* Buttons */
+
+button {
+
+    background: #38BDF8;
+    color: #0F172A;
+
+    border: none;
+    border-radius: 10px;
+
+    padding: 12px 18px;
+
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+
+    transform: translateY(-2px);
+
+    background: #0EA5E9;
+}
+
+/* Task List */
+
+ul {
+    padding: 0;
+}
+
+li {
+
+    list-style: none;
+
+    background: #1E293B;
+
+    padding: 15px;
+
+    margin-top: 12px;
+
+    border-left: 6px solid #38BDF8;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Dashboard Values */
+
+#progress {
+    color: #22C55E;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#score {
+    color: #FBBF24;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* AI Output */
+
+#aiOutput {
+    white-space: pre-wrap;
+    color: #E2E8F0;
+}
+
+/* Risk Output */
+
+#riskOutput {
+    white-space: pre-wrap;
+    color: #F8FAFC;
+}
+
+/* Scroll Bar */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #38BDF8;
+    border-radius: 10px;
+}
+
+.stats-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(220px,1fr));
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+.stat-card {
+
+    background: #1E293B;
+
+    padding: 18px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    font-weight: bold;
+
+    border: 1px solid #334155;
+}
+
+#scheduleOutput {
+
+    background: #1E293B;
+
+    padding: 18px;
+
+    border-radius: 15px;
+
+    margin-top: 12px;
+
+    white-space: pre-wrap;
+
+    box-shadow:
+        0 0 15px rgba(0,0,0,0.3);
+
+    color: #E2E8F0;
+}
