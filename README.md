@@ -1,4 +1,4 @@
-# Life-Saver-AI
+# Deadline-Guardian-AI
 AI-powered productivity companion for preventing missed deadlines.
 
 ## Features
